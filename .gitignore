@@ -1,0 +1,8 @@
+# Claude
+.claude
+logs
+
+# Noir private inputs and build artifacts
+Prover.toml
+inputs.bak.txt
+target/
